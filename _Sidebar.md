@@ -10,3 +10,4 @@
 
 ### Client module
 - [Overview](https://github.com/mindstorm38/msengine/wiki/2.0.-Client-module)
+- [Windowing](https://github.com/mindstorm38/msengine/wiki/2.1.-Windowing)
